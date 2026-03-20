@@ -49,11 +49,9 @@ export default function Navbar() {
   return (
     <nav className={`navbar${scrolled ? ' scrolled' : ''}`} id="navbar">
       <div className="nav-container">
-        <a href="#" className="nav-logo" onClick={e => handleLinkClick(e, 'home')}>
-          <span className="logo-icon">🍞</span>
-          <div className="logo-text">
-            <span className="logo-main">GUPTA.G BAKERS</span>
-            <span className="logo-sub">गुप्ता जी बेकर्स</span>
+        <a href="#" className="nav-logo-link" onClick={e => handleLinkClick(e, 'home')}>
+          <div className="logo-badge">
+            <img src="/images/logo.png.jpeg" alt="Yash Modern Bakery Logo" />
           </div>
         </a>
         <ul className={`nav-links${mobileOpen ? ' open' : ''}`}>

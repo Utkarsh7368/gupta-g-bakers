@@ -33,6 +33,38 @@ const products = [
     desc: 'From soft sandwich loaves to crusty artisan sourdough — fresh out of the oven, every day.',
     tag: 'Daily Fresh Batches',
   },
+  {
+    id: 'product-patties',
+    name: 'Patties',
+    img: '/images/patties.png',
+    badge: 'Hot Item',
+    desc: 'Flaky and golden crust filled with spicy aloo or paneer — the perfect savory snack.',
+    tag: 'Freshly Baked',
+  },
+  {
+    id: 'product-rusk',
+    name: 'Rusk & Toast',
+    img: '/images/rusk.png',
+    badge: 'Tea Time',
+    desc: 'Crispy, twice-baked rusks and toasts, traditionally flavored with cardamom or fennel.',
+    tag: 'Perfect With Chai',
+  },
+  {
+    id: 'product-nankhatai',
+    name: 'Nankhatai',
+    img: '/images/nankhatai.png',
+    badge: 'Traditional',
+    desc: 'Authentic Indian shortbread cookies that melt in your mouth, topped with nuts.',
+    tag: 'Festive Special',
+  },
+  {
+    id: 'product-cream-rolls',
+    name: 'Cream Rolls',
+    img: '/images/cream-rolls.png',
+    badge: 'Sweet',
+    desc: 'Crispy puff pastry horns filled with light, sweet vanilla cream.',
+    tag: 'Childhood Favorite',
+  },
 ]
 
 export default function Products() {

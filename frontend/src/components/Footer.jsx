@@ -9,12 +9,8 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <a href="#" className="nav-logo" onClick={e => handleClick(e, 'home')}>
-              <span className="logo-icon">🍞</span>
-              <div className="logo-text">
-                <span className="logo-main">GUPTA.G BAKERS</span>
-                <span className="logo-sub">गुप्ता जी बेकर्स</span>
-              </div>
+            <a href="#" className="nav-logo-link footer-logo-badge" onClick={e => handleClick(e, 'home')}>
+              <img src="/images/logo.png.jpeg" alt="Yash Modern Bakery Logo" />
             </a>
             <p>Bringing freshly baked happiness to Dibiyapur, every single day. Quality, tradition, and love in every bite.</p>
           </div>
